@@ -1,0 +1,16 @@
+<view class="container">
+  <view class="title">云端传感器实时数据</view>
+
+  <sensor-card title="温度" value="{{temp}}" unit="°C" abnormal="{{false}}"></sensor-card>
+  <sensor-card title="湿度" value="{{humidity}}" unit="%" abnormal="{{false}}"></sensor-card>
+  <sensor-card title="光照" value="{{light}}" unit="lx" abnormal="{{false}}"></sensor-card>
+  <sensor-card title="红外测距" value="{{infrared}}" unit="cm" abnormal="{{false}}"></sensor-card>
+  <sensor-card title="GPS" value="{{gps}}" unit="" abnormal="{{abnormal}}"></sensor-card>
+
+  <button bindtap="fetchData" class="refresh">手动刷新</button>
+  <button bindtap="simulateData" class="simulate">模拟数据</button>
+  <button bindtap="addDataToCloud" class="add">保存数据</button>
+  <button bindtap="checkDatabase" class="check">检查数据库</button>
+  <button bindtap="testCloudFunction" class="test">测试云函数</button>
+  <view class="error" wx:if="{{error}}">错误: {{error}}</view>
+</view>

@@ -1,0 +1,8 @@
+.container { padding: 20rpx; }
+.title { font-size: 30rpx; margin-bottom: 20rpx; color: #333; }
+.refresh { margin-top: 20rpx; width: 100%; background-color: #4CAF50; color: #fff; }
+.simulate { margin-top: 10rpx; width: 100%; background-color: #FF9800; color: #fff; }
+.add { margin-top: 10rpx; width: 100%; background-color: #9C27B0; color: #fff; }
+.check { margin-top: 10rpx; width: 100%; background-color: #00BCD4; color: #fff; }
+.test { margin-top: 10rpx; width: 100%; background-color: #2196F3; color: #fff; }
+.error { margin-top: 10rpx; color: #f44336; }

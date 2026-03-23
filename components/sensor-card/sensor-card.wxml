@@ -1,0 +1,5 @@
+<view class="sensor-card">
+  <view class="title">{{title}}</view>
+  <view class="value">{{value}} {{unit}}</view>
+  <view class="status" wx:if="{{abnormal}}">⚠️ 异常</view>
+</view>

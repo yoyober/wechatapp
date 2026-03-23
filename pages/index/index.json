@@ -1,0 +1,6 @@
+{
+  "navigationBarTitleText": "传感器数据",
+  "usingComponents": {
+    "sensor-card": "../../components/sensor-card/sensor-card"
+  }
+}
